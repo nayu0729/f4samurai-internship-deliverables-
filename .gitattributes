@@ -1,0 +1,17 @@
+# すべてのテキストは LF
+* text eol=lf
+
+# バイナリは変換しない
+*.png  -text
+*.jpg  -text
+*.jpeg -text
+*.gif  -text
+*.webp -text
+*.svg  -text
+*.woff -text
+*.woff2 -text
+*.ttf  -text
+
+# OS固有スクリプト
+*.bat  text eol=crlf
+*.ps1  text eol=crlf

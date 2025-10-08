@@ -1,0 +1,13 @@
+node_modules/
+dist
+*.local
+
+# Editor directories and files
+.DS_Store
+
+*storybook.log
+storybook-static
+.vscode/
+.specstory/
+
+

@@ -1,0 +1,26 @@
+@font-face {
+  font-family: 'CustomMincho';
+  src: url('../assets/fonts/Noto_Serif_JP/NotoSerifJP-VariableFont_wght.ttf')
+    format('truetype');
+}
+
+@font-face {
+  font-family: 'CustomGothic';
+  src: url('../assets/fonts/Noto_Sans_JP/NotoSansJP-VariableFont_wght.ttf')
+    format('truetype');
+}
+
+* {
+  user-select: none;
+}
+
+body {
+  overscroll-behavior: none;
+  font-family: 'CustomGothic', sans-serif;
+}
+
+#root {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+}
